@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevVision</title>
+
+    <style>
+        body{
+            background-color: rgb(1, 1, 14);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            
+
+
+        }
+
+        .cards{
+            display: flex;
+            gap: 30px;
+            padding: 2px;
+            margin: 2px;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .trabalho{
+            border-radius: 10px;
+            background-color: antiquewhite;
+            height: 50vh;
+            width: 50vh;
+          
+        }
+
+        .faculdade{
+            border-radius: 10px;
+            background-color: antiquewhite;
+            height: 50vh;
+            width: 50vh;
+
+        }
+
+        .trabalho li{
+            margin: 8px;
+            padding: 8px;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            width: 35vh;
+            background: linear-gradient( #da7c7c, #eb2929);
+            border-radius: 15px;
+
+        
+        }
+
+        .faculdade li{
+             margin: 8px;
+            padding: 8px;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            width: 35vh;
+            background: linear-gradient( #7e98ee, #1248db);
+            border-radius: 15px;
+
+        }
+
+        .trabalho h1{
+            background-color: #e90b1d;
+            border-radius: 20px;
+            color: antiquewhite;
+            padding: 15px;
+            margin: 15px;
+        }
+
+        
+        .faculdade h1{
+            background-color: #1e08e9;
+            border-radius: 20px;
+            color: antiquewhite;
+            padding: 15px;
+            margin: 15px;
+        }
+
+        .trabalho li:hover{
+            color: rgb(11, 9, 122);
+
+        }
+
+        .faculdade li:hover{
+            color: #e90b1d;
+        }
+        
+        .imagem {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 70px;
+            margin-top: 50px;
+        }
+
+        .imagem div{
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+        
+        }
+        
+        .imagem img{
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0px 14px 25px  #02060f;
+            
+        }
+
+        .imagem img:hover{
+            transform: scale(1.05);
+        }
+
+        .imagem p{
+            
+            margin-top: 10px; 
+            font-weight: bold;
+            font-size: 18px;
+            color: #dd3939;
+            
+        
+        }
+
+
+ .paniel{
+            border-radius: 28px;
+            background-color: #031a58;
+            padding: 10px;
+            margin: 10px;
+        }
+.paniel ul{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    color: #e90b1d;
+
+    
+}
+
+.paniel ul:hover{
+    color: aliceblue;
+}
+
+.paniel img {
+    width: 144px;
+    height: 132px;
+    object-fit: cover;
+    border-radius: 116px;
+}
+
+.entra{
+    margin-left: 10px;
+}
+.paniel h3{
+    
+    background-color: #dd3939;
+    border-radius: 10px;
+    width: 100px;
+    text-align: center;
+    color: #0b0541;
+    padding: 5px;
+    
+    
+}
+
+.contato{
+    background-color: #1248db;
+    border-radius: 10px;
+    padding: 9px;
+    margin: 2px;
+
+}
+    .contato p{
+        background-color: #da7c7c;
+        width: 120px;
+        text-align: center;
+        border-radius: 2px;
+        color: #1e08e9;
+        padding: 5px;
+        
+    }
+
+    .contato p:hover{
+        color: #02060f;
+    }
+
+    </style>
+</head>
+<body>
+
+    <div class="paniel">
+        <img src="foto.trobo.jpg" alt="foto">
+
+
+<div class="entra">
+        <h3>ENTRA</h3>
+        </div>
+        <ul>
+            <li>MENU</li>
+            <li>LOCALIZAÇAO</li>
+            <li>FERRAMENTAS</li>
+        </ul>
+
+    </div>
+
+
+    <div class="cards">
+
+        <div class="trabalho">
+            <h1>TRABALHO</h1>
+            <ul>
+                <li>Dev Web</li>
+                <li>Reunião</li>
+                <li>Dev Sotfwaer</li>
+                <li>Design</li>
+            </ul>
+        </div>
+
+        <div class="faculdade">
+            <h1>FACULDADE</h1>
+            <ul>
+                <li>Front-end</li>
+                <li>Gerencia de projetos</li>
+                <li>Direito</li>
+                <li>Back-end</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="imagem">
+        <div>
+        <img src="pf.foto.png" alt="foto">
+        <p>software</p>
+        </div>
+
+          <div>
+        <img src="pj.foto.png" alt="foto">
+        <p>hardware</p>
+        </div>
+
+        <div>
+        <img src="pr.foto.png" alt="foto">
+        <p>tecnologia</p>
+        </div>
+    </div>
+
+    <div class="contato">
+        <div class="whats">
+            <p> Whats: (11)98955444</p>
+        </div>
+<div class="insta">
+    <p>INSTAGRAM: @_blabla</p>
+</div>
+
+    </div>
+
+
+    
+</body>
+</html>
